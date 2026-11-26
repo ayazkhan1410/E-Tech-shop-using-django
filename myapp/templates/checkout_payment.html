@@ -207,7 +207,7 @@
 <script>
 
 
-        const stripe = Stripe("pk_test_51Ovj1kHMaLFgg1XNRB1Dq4uVviq4ZkJbd460w75eSyAo13efBdBJPRgOpPX3J7C8vm2u17ir3xGeq2FQphguc0R800AqslFwHv");
+        const stripe = Stripe("{{ STRIPE_PUBLIC_KEY }}");
         const elements = stripe.elements();
         
         const style = {

@@ -1,7 +1,11 @@
 # store/context_processors.py
 
-from .models import Category, Product, Company
 import random
+
+from django.conf import settings
+
+from .models import Category, Product
+
 
 def global_store_context(request):
     categories = Category.objects.filter(is_active=True)
@@ -22,3 +26,7 @@ def global_store_context(request):
         'trending_products': trending_products,
         'shuffled_products': shuffled_products,
     }
+
+
+def stripe_public_key(request):
+    return {"STRIPE_PUBLIC_KEY": settings.STRIPE_PUBLIC_KEY}

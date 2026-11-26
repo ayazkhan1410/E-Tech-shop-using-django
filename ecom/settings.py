@@ -10,17 +10,18 @@ For the full list of settings and their values, see
 https://docs.djangoproject.com/en/5.0/ref/settings/
 """
 
+import os
 from pathlib import Path
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
 
 
-SECRET_KEY = 'django-insecure-zuv=k@sr!sohaso=#z++2083(mdz&_9_5282a)l*9l87yk*$&c'
+SECRET_KEY = os.environ['DJANGO_SECRET_KEY']
 
-STRIPE_SECRET_KEY = "sk_test_51Ovj1kHMaLFgg1XNC8R80dAVvjaameuOg0zpMih1Xnd7jB4IoTyAwPc2p8v63nBEe0AmQRU5Tvp8Wzmw2SBLrNQ6009wB5KaoF"
+STRIPE_SECRET_KEY = os.environ.get('STRIPE_SECRET_KEY', '')
 
-STRIPE_PUBLIC_KEY = "pk_test_51Ovj1kHMaLFgg1XNRB1Dq4uVviq4ZkJbd460w75eSyAo13efBdBJPRgOpPX3J7C8vm2u17ir3xGeq2FQphguc0R800AqslFwHv"
+STRIPE_PUBLIC_KEY = os.environ.get('STRIPE_PUBLIC_KEY', '')
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/5.0/howto/deployment/checklist/
 
@@ -68,6 +69,7 @@ TEMPLATES = [
                 'django.template.context_processors.request',
                 'django.contrib.auth.context_processors.auth',
                 'django.contrib.messages.context_processors.messages',
+                'myapp.context_processors.stripe_public_key',
                 'myapp.context_processors.global_store_context',  
                 
             ],
@@ -124,8 +126,8 @@ EMAIL_BACKEND = 'django.core.mail.backends.smtp.EmailBackend'
 EMAIL_HOST = 'smtp.gmail.com'
 EMAIL_USE_TLS = True
 EMAIL_PORT = 587
-EMAIL_HOST_USER = 'rzxgraphics@gmail.com'
-EMAIL_HOST_PASSWORD = "cxtp bght dzye zomd"
+EMAIL_HOST_USER = os.environ.get('EMAIL_HOST_USER', '')
+EMAIL_HOST_PASSWORD = os.environ.get('EMAIL_HOST_PASSWORD', '')
 
 # Static files (CSS, JavaScript, Images)
 # https://docs.djangoproject.com/en/5.0/howto/static-files/
