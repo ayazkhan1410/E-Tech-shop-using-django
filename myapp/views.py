@@ -106,7 +106,7 @@ def about_us(request):
 @login_required(login_url='login')
 # add to cart
 def checkout_cart(request, slug):
-    product = Product.objects.values_list('slug', flat=True).get(slug=slug)
+    product = get_object_or_404(Product, slug=slug)
        
     user = request.user
     cart_items, created = Cart.objects.get_or_create(user=user, product=product, is_ordered=False)
