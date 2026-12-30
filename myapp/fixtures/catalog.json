@@ -1,0 +1,1055 @@
+[
+{
+ "model": "myapp.category",
+ "pk": 1,
+ "fields": {
+  "category": "Mobile Phones",
+  "is_active": true
+ }
+},
+{
+ "model": "myapp.category",
+ "pk": 2,
+ "fields": {
+  "category": "Laptops",
+  "is_active": true
+ }
+},
+{
+ "model": "myapp.category",
+ "pk": 3,
+ "fields": {
+  "category": "Tablet",
+  "is_active": true
+ }
+},
+{
+ "model": "myapp.category",
+ "pk": 5,
+ "fields": {
+  "category": "Dekstop Computers",
+  "is_active": true
+ }
+},
+{
+ "model": "myapp.category",
+ "pk": 6,
+ "fields": {
+  "category": "Watches",
+  "is_active": true
+ }
+},
+{
+ "model": "myapp.company",
+ "pk": 1,
+ "fields": {
+  "category": 1,
+  "company": "Apple",
+  "is_active": true
+ }
+},
+{
+ "model": "myapp.company",
+ "pk": 2,
+ "fields": {
+  "category": 2,
+  "company": "HP",
+  "is_active": true
+ }
+},
+{
+ "model": "myapp.company",
+ "pk": 4,
+ "fields": {
+  "category": 1,
+  "company": "Realme",
+  "is_active": true
+ }
+},
+{
+ "model": "myapp.company",
+ "pk": 5,
+ "fields": {
+  "category": 1,
+  "company": "Asus",
+  "is_active": true
+ }
+},
+{
+ "model": "myapp.company",
+ "pk": 6,
+ "fields": {
+  "category": 1,
+  "company": "Ximio",
+  "is_active": true
+ }
+},
+{
+ "model": "myapp.company",
+ "pk": 7,
+ "fields": {
+  "category": 1,
+  "company": "Samsung",
+  "is_active": true
+ }
+},
+{
+ "model": "myapp.company",
+ "pk": 8,
+ "fields": {
+  "category": 1,
+  "company": "Oppo",
+  "is_active": true
+ }
+},
+{
+ "model": "myapp.company",
+ "pk": 9,
+ "fields": {
+  "category": 2,
+  "company": "Dell",
+  "is_active": true
+ }
+},
+{
+ "model": "myapp.company",
+ "pk": 10,
+ "fields": {
+  "category": 2,
+  "company": "Lenovo",
+  "is_active": true
+ }
+},
+{
+ "model": "myapp.company",
+ "pk": 11,
+ "fields": {
+  "category": 2,
+  "company": "Acer",
+  "is_active": true
+ }
+},
+{
+ "model": "myapp.company",
+ "pk": 12,
+ "fields": {
+  "category": 2,
+  "company": "Microsoft",
+  "is_active": true
+ }
+},
+{
+ "model": "myapp.company",
+ "pk": 13,
+ "fields": {
+  "category": 1,
+  "company": "Google Pixel",
+  "is_active": true
+ }
+},
+{
+ "model": "myapp.company",
+ "pk": 14,
+ "fields": {
+  "category": 2,
+  "company": "ROG",
+  "is_active": true
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 1,
+ "fields": {
+  "category": 1,
+  "company": 1,
+  "product_name": "Iphone X",
+  "product_description": "amazing",
+  "orignal_price": 119999,
+  "discount_percentage": 2,
+  "warranty": 1,
+  "product_image": "product_images/iphone_x_5cZkDME.jpg",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": true,
+  "slug": "iphone-x",
+  "created_at": "2024-04-28T12:55:12.723Z"
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 2,
+ "fields": {
+  "category": 1,
+  "company": 1,
+  "product_name": "Iphone 6s",
+  "product_description": "amazing iphone",
+  "orignal_price": 13500,
+  "discount_percentage": 20,
+  "warranty": 1,
+  "product_image": "product_images/Iphone_6s_kgGVvFA.png",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": false,
+  "slug": "iphone-6s",
+  "created_at": "2024-04-29T09:18:16.035Z"
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 3,
+ "fields": {
+  "category": 2,
+  "company": 2,
+  "product_name": "HP core i7",
+  "product_description": "The HP Core i7 laptop is a high-performance device designed to meet the demands of both professionals and power users. Equipped with the latest Intel Core i7 processor, it offers exceptional speed and efficiency for multitasking, intensive computing tasks, and creative work. The laptop features a vibrant Full HD or higher resolution display, ensuring sharp and clear visuals for an immersive viewing experience. With up to 16GB or more of RAM and a fast SSD, it provides ample memory and storage for smooth performance and quick data access. The HP Core i7 laptop also boasts a robust build quality, advanced security features, and a variety of connectivity options, making it an ideal choice for those seeking a powerful and versatile laptop for work and entertainment.",
+  "orignal_price": 120000,
+  "discount_percentage": 35,
+  "warranty": 1,
+  "product_image": "product_images/hp_laptop_02_WAaRJOV.jpeg",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": false,
+  "slug": "hp-core-i7",
+  "created_at": "2024-05-26T10:52:01.309Z"
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 5,
+ "fields": {
+  "category": 5,
+  "company": 1,
+  "product_name": "Apple IMac M1",
+  "product_description": "Introducing the Apple iMac 24-inch with M1 chip! This sleek all-in-one desktop features a stunning 4.5K Retina display, available in multiple vibrant colors. Powered by the M1 chip, it delivers incredible performance and efficiency. Key features include a 1080p FaceTime HD camera, studio-quality microphones, and a six-speaker sound system. With up to 16GB RAM, up to 2TB SSD storage, and Thunderbolt/USB 4 ports, it's perfect for both work and play. Upgrade your workspace with the new iMac!",
+  "orignal_price": 594997,
+  "discount_percentage": 1,
+  "warranty": 1,
+  "product_image": "product_images/imac.jpg",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": true,
+  "slug": "apple-imac-m1",
+  "created_at": "2024-06-09T18:52:06.447Z"
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 6,
+ "fields": {
+  "category": 2,
+  "company": 1,
+  "product_name": "Macbook air",
+  "product_description": "The MacBook Air, powered by Apple's M1 chip, combines powerful performance with a sleek, lightweight design. It features a stunning 13.3-inch Retina display with vibrant colors and sharp details. With up to 18 hours of battery life, it's perfect for all-day use. The MacBook Air includes a comfortable Magic Keyboard, fast SSD storage, and advanced security with Touch ID. Ideal for both work and play, it offers exceptional speed and efficiency in a portable package.",
+  "orignal_price": 265999,
+  "discount_percentage": 2,
+  "warranty": 1,
+  "product_image": "product_images/macbookair-og-202402_4fbNnyX.jpeg",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": true,
+  "slug": "macbook-air",
+  "created_at": "2024-06-09T19:22:31.623Z"
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 7,
+ "fields": {
+  "category": 1,
+  "company": 1,
+  "product_name": "Iphone SE",
+  "product_description": "The iPhone SE packs powerful features into a compact design. With its familiar 4.7-inch Retina HD display and Touch ID, it offers a comfortable user experience. Powered by the A13 Bionic chip, it delivers fast performance and smooth multitasking. The single-camera system captures stunning photos and 4K videos, while Portrait mode adds depth to your shots. With its affordable price and modern features, the iPhone SE is a great choice for those who prefer a smaller smartphone without compromising on performance.",
+  "orignal_price": 92499,
+  "discount_percentage": 5,
+  "warranty": 1,
+  "product_image": "product_images/Iphone_SE.jpg",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": false,
+  "slug": "iphone-se",
+  "created_at": "2024-06-09T19:32:02.770Z"
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 8,
+ "fields": {
+  "category": 6,
+  "company": 1,
+  "product_name": "Apple watch series 9",
+  "product_description": "The Apple Watch Series 9 is the latest iteration of Apple's iconic smartwatch, offering cutting-edge features and unparalleled convenience. With its sleek design and advanced health tracking capabilities, it seamlessly integrates into your lifestyle. Enjoy a vibrant and responsive display, customizable watch faces, and a range of fitness tracking options, including activity rings, workouts, and heart rate monitoring. Stay connected with notifications, calls, and messages right on your wrist, and take advantage of built-in GPS and optional cellular connectivity for added freedom. Whether you're staying active, managing your schedule, or simply staying in touch, the Apple Watch Series 9 is your ultimate companion for everyday life.",
+  "orignal_price": 115999,
+  "discount_percentage": 2,
+  "warranty": 1,
+  "product_image": "product_images/apple_watch_series_9.jpg",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": true,
+  "slug": "apple-watch-series-9",
+  "created_at": "2024-06-09T19:54:31.379Z"
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 9,
+ "fields": {
+  "category": 5,
+  "company": 1,
+  "product_name": "Mac Mini",
+  "product_description": "The Mac Mini is a compact and versatile desktop computer that packs impressive power into a small package. With its sleek design and powerful performance, it's perfect for a variety of tasks, from everyday computing to creative projects and more. It features the latest Apple silicon, offering fast processing speeds and efficient multitasking capabilities. With a range of connectivity options, including Thunderbolt ports, USB-C, HDMI, and Ethernet, it easily integrates into any setup. Whether you're a professional looking for a powerful workstation or a casual user in need of a reliable computer, the Mac Mini delivers a seamless and efficient computing experience.",
+  "orignal_price": 187900,
+  "discount_percentage": 2,
+  "warranty": 1,
+  "product_image": "product_images/mac-mini-hero.jpg",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": false,
+  "slug": "mac-mini",
+  "created_at": "2024-06-09T20:07:31.922Z"
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 10,
+ "fields": {
+  "category": 1,
+  "company": 1,
+  "product_name": "Iphone 15 pro",
+  "product_description": "The iPhone 15 Pro, Apple's latest flagship smartphone, features a sleek design with a durable titanium frame and ceramic shield front cover. Equipped with the powerful A17 Bionic chip, it offers unmatched performance and efficiency. The 6.1-inch Super Retina XDR display delivers stunning visuals with ProMotion technology for smoother scrolling. The advanced triple-camera system includes a 48MP main sensor, ultra-wide lens, and telephoto lens, providing exceptional photo and video quality. Enhanced battery life, 5G connectivity, and a range of innovative features make the iPhone 15 Pro a top choice for tech enthusiasts.",
+  "orignal_price": 243000,
+  "discount_percentage": 10,
+  "warranty": 1,
+  "product_image": "product_images/apple_15_pro_03_4XOizlb.jpg",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": false,
+  "slug": "iphone-15-pro",
+  "created_at": "2024-06-10T08:19:26.646Z"
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 11,
+ "fields": {
+  "category": 1,
+  "company": 5,
+  "product_name": "Asus ROG Phone II",
+  "product_description": "The Asus ROG Phone II is a powerful gaming smartphone designed for serious gamers. It features a 6.59-inch AMOLED display with a 120Hz refresh rate, providing ultra-smooth and responsive visuals. Powered by the Qualcomm Snapdragon 855+ processor and up to 12GB of RAM, it delivers exceptional performance for demanding games and multitasking. The 6000mAh battery ensures long gaming sessions without interruption. With its advanced cooling system, customizable RGB lighting, and gaming-specific features like AirTriggers and enhanced audio, the ROG Phone II offers a premium gaming experience on the go.",
+  "orignal_price": 164000,
+  "discount_percentage": 5,
+  "warranty": 1,
+  "product_image": "product_images/asus-rog-phone-ii-2-pakistan-priceoye-4g1co-500x500_EJZ62gG.webp",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": true,
+  "slug": "asus-rog-phone-ii",
+  "created_at": "2024-06-10T08:45:21.167Z"
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 12,
+ "fields": {
+  "category": 1,
+  "company": 4,
+  "product_name": "Realme C67",
+  "product_description": "The Realme C67 is an affordable smartphone that combines essential features with a sleek design. It boasts a 6.5-inch HD+ display, providing clear and vibrant visuals for everyday use. Powered by a MediaTek Helio G35 processor and 4GB of RAM, it ensures smooth performance for basic multitasking and casual gaming. The 5000mAh battery offers extended battery life, allowing for all-day usage on a single charge. Equipped with a dual-camera system featuring a 13MP main sensor and a 2MP depth sensor, the Realme C67 captures decent photos and portraits. With its modern design and value-for-money features, the Realme C67 is an excellent choice for budget-conscious consumers.",
+  "orignal_price": 47999,
+  "discount_percentage": 5,
+  "warranty": 1,
+  "product_image": "product_images/Realme_C67_8EFYM2q.webp",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": false,
+  "slug": "realme-c67",
+  "created_at": "2024-06-10T08:46:40.971Z"
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 13,
+ "fields": {
+  "category": 1,
+  "company": 6,
+  "product_name": "Redmi Note 13",
+  "product_description": "108MP+8MP+2MP triple camera | In-screen fingerprint sensor AI Face Unlock | GPS: L1 | GLONASS: G1 | BDS: B1I | Galileo E1",
+  "orignal_price": 57000,
+  "discount_percentage": 5,
+  "warranty": 1,
+  "product_image": "product_images/65ec023d67e45_1709965885.webp",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": false,
+  "slug": "redmi-note-13",
+  "created_at": "2024-06-10T08:49:17.303Z"
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 14,
+ "fields": {
+  "category": 1,
+  "company": 7,
+  "product_name": "Samsung Galaxy S24",
+  "product_description": "The Samsung Galaxy S24 is a flagship smartphone that combines cutting-edge technology with elegant design. It features a 6.8-inch Dynamic AMOLED 2X display with a 120Hz refresh rate, offering stunning visuals and smooth interactions. Powered by the latest Exynos 2400 or Snapdragon 8 Gen 3 processor (depending on the region) and up to 16GB of RAM, it delivers top-tier performance for multitasking, gaming, and productivity. The triple-camera system, including a 108MP main sensor, ultra-wide lens, and telephoto lens, provides exceptional photo and video quality. With its 5000mAh battery, fast charging capabilities, and advanced software features, the Galaxy S24 offers a premium user experience, making it a standout choice in the high-end smartphone market.",
+  "orignal_price": 269998,
+  "discount_percentage": 5,
+  "warranty": 1,
+  "product_image": "product_images/Samsung_Galaxy_S24_tUYga3m.webp",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": false,
+  "slug": "samsung-galaxy-s24",
+  "created_at": "2024-06-10T08:51:32.370Z"
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 15,
+ "fields": {
+  "category": 1,
+  "company": 8,
+  "product_name": "Oppo reno 11 5g",
+  "product_description": "The Oppo Reno 11 5G is a stylish and powerful smartphone designed for modern users. It features a 6.7-inch AMOLED display with a 120Hz refresh rate, ensuring vibrant visuals and smooth scrolling. Powered by the MediaTek Dimensity 920 processor and 8GB of RAM, it offers strong performance for multitasking and gaming. The device supports 5G connectivity, providing fast internet speeds. Its versatile triple-camera system includes a 64MP main sensor, an ultra-wide lens, and a macro lens, delivering high-quality photos and videos. With a 4500mAh battery and fast charging support, the Oppo Reno 11 5G ensures extended use and quick power-ups, making it a great choice for those seeking a feature-rich, mid-range smartphone.",
+  "orignal_price": 118999,
+  "discount_percentage": 4,
+  "warranty": 1,
+  "product_image": "product_images/oppo-reno-11-5g-pakistan-priceoye-lb2hi_M3CIr3t.jpg",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": false,
+  "slug": "oppo-reno-11-5g",
+  "created_at": "2024-06-10T08:54:10.105Z"
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 16,
+ "fields": {
+  "category": 1,
+  "company": 1,
+  "product_name": "Iphone 15",
+  "product_description": "The iPhone 15 is a sleek and powerful addition to Apple's iconic smartphone lineup. It features a 6.1-inch Super Retina XDR display, providing stunning clarity and vibrant colors. Powered by the A16 Bionic chip, it ensures fast and efficient performance for all tasks, from multitasking to gaming. The dual-camera system includes a 48MP main sensor and an ultra-wide lens, delivering exceptional photo and video quality with enhanced low-light performance. With improved battery life, 5G connectivity, and advanced features like Face ID and MagSafe, the iPhone 15 offers a premium experience, blending cutting-edge technology with Apple's renowned design and user-friendly interface.",
+  "orignal_price": 329050,
+  "discount_percentage": 2,
+  "warranty": 1,
+  "product_image": "product_images/apple-iphone-15-pakistan-priceoye-z3uq9-500x500_zv3WPYp.webp",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": false,
+  "slug": "iphone-15",
+  "created_at": "2024-06-10T08:55:45.334Z"
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 17,
+ "fields": {
+  "category": 2,
+  "company": 9,
+  "product_name": "DELL Vostro 15 3520",
+  "product_description": "The Dell Vostro 15 3520 is a reliable and efficient laptop designed for business and professional use. Powered by the 12th Gen Intel Core i5 processor, it delivers robust performance for multitasking, productivity, and everyday computing tasks. The laptop features a 15.6-inch Full HD display, providing clear and vibrant visuals for work and entertainment. With up to 16GB of RAM and a 512GB SSD, it offers ample memory and storage for smooth operation and quick access to files and applications. The Vostro 15 3520 also includes essential business features such as a built-in HD webcam, enhanced security options, and a range of connectivity ports, making it an excellent choice for professionals seeking a reliable and capable work laptop.",
+  "orignal_price": 134999,
+  "discount_percentage": 5,
+  "warranty": 1,
+  "product_image": "product_images/Dell.jpg",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": false,
+  "slug": "dell-vostro-15-3520",
+  "created_at": "2024-06-10T08:58:15.160Z"
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 18,
+ "fields": {
+  "category": 2,
+  "company": 10,
+  "product_name": "Yoga Slim 7x",
+  "product_description": "The Yoga Slim 7x (14\" Snapdragon) is a premium ultraportable laptop designed for both productivity and entertainment on the go. Powered by the Qualcomm Snapdragon 8cx Gen 3 processor, it offers exceptional performance, efficiency, and long battery life for all-day use. The laptop features a sleek and lightweight design, with a 14-inch Full HD display that delivers vibrant colors and crisp visuals. With up to 16GB of RAM and fast SSD storage, it provides smooth multitasking and quick access to files and applications. The Yoga Slim 7x also includes modern features such as Wi-Fi 6E connectivity, a fingerprint reader, and a range of ports for versatile connectivity options. Whether you're working from home, streaming movies, or browsing the web, the Yoga Slim 7x offers a premium experience in a portable package.",
+  "orignal_price": 259999,
+  "discount_percentage": 4,
+  "warranty": 1,
+  "product_image": "product_images/yoga-slim-7x-header.png",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": false,
+  "slug": "yoga-slim-7x",
+  "created_at": "2024-06-10T09:00:25.652Z"
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 19,
+ "fields": {
+  "category": 2,
+  "company": 12,
+  "product_name": "Surface 4",
+  "product_description": "The Microsoft Surface Laptop 4 is a sleek and versatile laptop that combines style, performance, and portability. Available in 13.5-inch and 15-inch models, it features a premium design with a high-resolution PixelSense touchscreen display, providing vibrant colors and crisp details. Powered by the latest Intel Core or AMD Ryzen processors, it offers powerful performance for productivity, creativity, and entertainment tasks. With up to 32GB of RAM and fast SSD storage options, it provides ample memory and storage for smooth multitasking and quick access to files and applications. The Surface Laptop 4 also boasts all-day battery life, a comfortable keyboard, and a range of ports for connectivity, making it an ideal choice for professionals, students, and anyone in need of a reliable and stylish laptop for work and play.",
+  "orignal_price": 405799,
+  "discount_percentage": 24,
+  "warranty": 1,
+  "product_image": "product_images/microsoft_surface_laptop_416_-_tejar_1.jpg",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": false,
+  "slug": "surface-4",
+  "created_at": "2024-06-10T09:03:23.499Z"
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 20,
+ "fields": {
+  "category": 2,
+  "company": 2,
+  "product_name": "HP 15S-FQ5299NIA",
+  "product_description": "The HP 15s-FQ5299nia is a reliable and affordable laptop designed for everyday computing tasks. Featuring a 15.6-inch HD display, it offers clear visuals for work, study, and entertainment. Powered by an Intel or AMD processor, it provides sufficient performance for browsing the web, streaming videos, and running productivity applications. With up to 8GB of RAM and ample storage options, including SSDs for faster boot times and app launches, it ensures smooth multitasking and quick access to files. The laptop also includes essential features such as a webcam, built-in speakers, and a range of connectivity options, making it a practical choice for students, home users, and professionals seeking a budget-friendly laptop for daily use.",
+  "orignal_price": 220000,
+  "discount_percentage": 19,
+  "warranty": 1,
+  "product_image": "product_images/hp-15s-fq5299nia-laptop-12th-gen-core-i7-8gb-512gb-ssd-pakistan-priceoye_9f5axqw.webp",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": false,
+  "slug": "hp-15s-fq5299nia",
+  "created_at": "2024-06-10T09:06:19.601Z"
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 21,
+ "fields": {
+  "category": 1,
+  "company": 13,
+  "product_name": "Google Pixel 4 XL",
+  "product_description": "The Google Pixel 4 XL is a premium smartphone known for its exceptional camera capabilities and clean Android experience. Featuring a large 6.3-inch Quad HD+ OLED display with smooth 90Hz refresh rate, it offers vibrant colors and smooth animations. Powered by the Qualcomm Snapdragon 855 processor and 6GB of RAM, it delivers snappy performance for multitasking and gaming. The standout feature of the Pixel 4 XL is its camera system, which includes a 12.2MP main sensor and a 16MP telephoto lens, providing excellent photo and video quality in various lighting conditions. Additionally, the Pixel 4 XL offers features like Motion Sense, which allows for gesture controls, and Face Unlock for convenient security. With its clean and intuitive software experience, regular updates directly from Google, and premium build quality, the Pixel 4 XL remains a compelling choice for Android enthusiasts and photography enthusiasts alike.",
+  "orignal_price": 124999,
+  "discount_percentage": 5,
+  "warranty": 1,
+  "product_image": "product_images/google-pixel-4-xl-pakistan-priceoye-zqway-500x500.webp",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": true,
+  "slug": "google-pixel-4-xl",
+  "created_at": "2024-06-10T09:16:56.949Z"
+ }
+},
+{
+ "model": "myapp.product",
+ "pk": 22,
+ "fields": {
+  "category": 2,
+  "company": 14,
+  "product_name": "ROG Strix G15",
+  "product_description": "The ROG Strix G15 is a powerful gaming laptop designed for high-performance gaming experiences. With its robust hardware and stylish design, it's a favorite among gamers seeking both power and aesthetics.\r\n\r\n1. **Performance**: Equipped with up to an Intel Core i9 processor and NVIDIA GeForce RTX graphics, the ROG Strix G15 delivers exceptional gaming performance. Whether you're playing the latest AAA titles or streaming content, the powerful hardware ensures smooth gameplay and fast rendering.\r\n\r\n2. **Display**: The laptop features a high-refresh-rate display with options for up to 300Hz, providing buttery-smooth visuals and minimizing motion blur during fast-paced gaming. The display also boasts vibrant colors and excellent contrast, enhancing the gaming experience.\r\n\r\n3. **Cooling System**: To maintain optimal performance during intense gaming sessions, the ROG Strix G15 is equipped with an advanced cooling system. Multiple heat pipes, strategically placed vents, and efficient fans work together to dissipate heat and keep temperatures in check, ensuring stable performance even under heavy loads.\r\n\r\nWith its powerful hardware, high-refresh-rate display, and advanced cooling system, the ROG Strix G15 is a top choice for gamers who demand performance and reliability from their gaming laptops.",
+  "orignal_price": 236000,
+  "discount_percentage": 2,
+  "warranty": 1,
+  "product_image": "product_images/w273.png",
+  "is_stock": true,
+  "is_active": true,
+  "is_trending": true,
+  "slug": "rog-strix-g15",
+  "created_at": "2024-06-10T09:19:58.454Z"
+ }
+},
+{
+ "model": "myapp.featureproductimage",
+ "pk": 1,
+ "fields": {
+  "product": 5,
+  "image": "feature_product_images/feature_iamge.webp"
+ }
+},
+{
+ "model": "myapp.featureproductimage",
+ "pk": 2,
+ "fields": {
+  "product": 5,
+  "image": "feature_product_images/2nd.jpg"
+ }
+},
+{
+ "model": "myapp.featureproductimage",
+ "pk": 3,
+ "fields": {
+  "product": 5,
+  "image": "feature_product_images/3rd.jpg"
+ }
+},
+{
+ "model": "myapp.featureproductimage",
+ "pk": 4,
+ "fields": {
+  "product": 7,
+  "image": "feature_product_images/Iphone_Se_Featrue.webp"
+ }
+},
+{
+ "model": "myapp.featureproductimage",
+ "pk": 5,
+ "fields": {
+  "product": 7,
+  "image": "feature_product_images/iphone_SE_Feature.png"
+ }
+},
+{
+ "model": "myapp.featureproductimage",
+ "pk": 6,
+ "fields": {
+  "product": 7,
+  "image": "feature_product_images/Iphoen_se_pro.jpg"
+ }
+},
+{
+ "model": "myapp.featureproductimage",
+ "pk": 7,
+ "fields": {
+  "product": 8,
+  "image": "feature_product_images/Featrue_iamge.jpg"
+ }
+},
+{
+ "model": "myapp.featureproductimage",
+ "pk": 8,
+ "fields": {
+  "product": 8,
+  "image": "feature_product_images/2nd_Feature_iamge_apple_watch.webp"
+ }
+},
+{
+ "model": "myapp.featureproductimage",
+ "pk": 9,
+ "fields": {
+  "product": 9,
+  "image": "feature_product_images/1_feature.jpg"
+ }
+},
+{
+ "model": "myapp.featureproductimage",
+ "pk": 10,
+ "fields": {
+  "product": 9,
+  "image": "feature_product_images/2nd_feature.jpg"
+ }
+},
+{
+ "model": "myapp.featureproductimage",
+ "pk": 11,
+ "fields": {
+  "product": 9,
+  "image": "feature_product_images/3rd_feature.jpg"
+ }
+},
+{
+ "model": "myapp.featureproductimage",
+ "pk": 12,
+ "fields": {
+  "product": 10,
+  "image": "feature_product_images/iPhone-15-Pro-Lineup-Feature.jpg"
+ }
+},
+{
+ "model": "myapp.featureproductimage",
+ "pk": 13,
+ "fields": {
+  "product": 21,
+  "image": "feature_product_images/1.webp"
+ }
+},
+{
+ "model": "myapp.featureproductimage",
+ "pk": 14,
+ "fields": {
+  "product": 21,
+  "image": "feature_product_images/2.webp"
+ }
+},
+{
+ "model": "myapp.featureproductimage",
+ "pk": 15,
+ "fields": {
+  "product": 21,
+  "image": "feature_product_images/3.webp"
+ }
+},
+{
+ "model": "myapp.featureproductimage",
+ "pk": 16,
+ "fields": {
+  "product": 21,
+  "image": "feature_product_images/4.jpg"
+ }
+},
+{
+ "model": "myapp.productdescription",
+ "pk": 1,
+ "fields": {
+  "product": 5,
+  "feature": "Stunning 24-inch 4.5K Retina Display:",
+  "product_description": "Experience vibrant colors and incredible detail with a 4480 x 2520 resolution, perfect for creative work and entertainment.",
+  "product_image": "product_description_images/display_fwfoH4P.jpg"
+ }
+},
+{
+ "model": "myapp.productdescription",
+ "pk": 2,
+ "fields": {
+  "product": 5,
+  "feature": "Powerful M1 Chip",
+  "product_description": "Enjoy exceptional performance and energy efficiency, enabling smooth multitasking and handling demanding tasks with ease.",
+  "product_image": "product_description_images/m1_chip.webp"
+ }
+},
+{
+ "model": "myapp.productdescription",
+ "pk": 3,
+ "fields": {
+  "product": 5,
+  "feature": "Ultra-thin Design",
+  "product_description": "The sleek and slim profile of the iMac, available in multiple vibrant colors, adds a stylish and modern touch to any workspace.",
+  "product_image": "product_description_images/Redesigned-iMac-8.jpg"
+ }
+},
+{
+ "model": "myapp.productdescription",
+ "pk": 4,
+ "fields": {
+  "product": 6,
+  "feature": "M1 Chip Performance:",
+  "product_description": "Experience incredible speed and efficiency with the Apple M1 chip, providing up to 3.5x faster CPU performance and up to 5x faster graphics.",
+  "product_image": "product_description_images/m1_chip_PaxmZ9Z.webp"
+ }
+},
+{
+ "model": "myapp.productdescription",
+ "pk": 5,
+ "fields": {
+  "product": 6,
+  "feature": "Stunning Retina Display",
+  "product_description": "Enjoy vibrant colors and sharp details on the 13.3-inch Retina display, perfect for everything from graphic design to watching movies.",
+  "product_image": "product_description_images/mackboook_dispaly.jpg"
+ }
+},
+{
+ "model": "myapp.productdescription",
+ "pk": 6,
+ "fields": {
+  "product": 6,
+  "feature": "All-day Battery Life:",
+  "product_description": "Stay productive and entertained with up to 18 hours of battery life, allowing you to work, study, or play throughout the day without needing to recharge.",
+  "product_image": "product_description_images/battery.jpg"
+ }
+},
+{
+ "model": "myapp.productdescription",
+ "pk": 7,
+ "fields": {
+  "product": 7,
+  "feature": "A13 Bionic Chip:",
+  "product_description": "Powered by the same chip found in the iPhone 11 series, the iPhone SE delivers fast and fluid performance for seamless multitasking, gaming, and app usage.",
+  "product_image": "product_description_images/a13.webp"
+ }
+},
+{
+ "model": "myapp.productdescription",
+ "pk": 8,
+ "fields": {
+  "product": 7,
+  "feature": "4.7-inch Retina HD Display",
+  "product_description": "Enjoy crisp and vibrant visuals on the 4.7-inch Retina HD display, perfect for browsing the web, watching videos, and viewing photos.",
+  "product_image": "product_description_images/4.7-inch_Retina_HD_Display.webp"
+ }
+},
+{
+ "model": "myapp.productdescription",
+ "pk": 9,
+ "fields": {
+  "product": 7,
+  "feature": "Advanced Camera System",
+  "product_description": "Capture stunning photos and videos with the 12-megapixel Wide camera, featuring Portrait mode with advanced bokeh and Depth Control for professional-looking portraits.",
+  "product_image": "product_description_images/camera_iphone_se.webp"
+ }
+},
+{
+ "model": "myapp.productdescription",
+ "pk": 10,
+ "fields": {
+  "product": 8,
+  "feature": "Health and Fitness Tracking:",
+  "product_description": "Offers comprehensive health and fitness tracking features, including heart rate monitoring, ECG app, blood oxygen monitoring, sleep tracking, and advanced workout metrics. It also provides personalized activity goals and coaching to help users stay motivated and active.",
+  "product_image": "product_description_images/featured-1560434269-GettyImages-882538278.jpg"
+ }
+},
+{
+ "model": "myapp.productdescription",
+ "pk": 11,
+ "fields": {
+  "product": 8,
+  "feature": "Operating System and Integration",
+  "product_description": "Runs on watchOS, offering seamless integration with other Apple devices like iPhone, iPad, and Mac. It provides access to the extensive ecosystem of Apple apps, services, and features, including Siri integration, Apple Pay, and the ability to make and receive calls and messages.",
+  "product_image": "product_description_images/operating_system.jpg"
+ }
+},
+{
+ "model": "myapp.productdescription",
+ "pk": 12,
+ "fields": {
+  "product": 9,
+  "feature": "Compact Design:",
+  "product_description": "The Mac Mini features a sleek and compact design that fits neatly into any workspace, making it perfect for small desks or home entertainment setups. Images of its compact form factor are readily available online.",
+  "product_image": "product_description_images/mac_mini_design.jpeg"
+ }
+},
+{
+ "model": "myapp.productdescription",
+ "pk": 13,
+ "fields": {
+  "product": 9,
+  "feature": "Port Variety",
+  "product_description": "With a variety of ports including Thunderbolt, USB-C, HDMI, and Ethernet, the Mac Mini offers versatile connectivity options for peripherals, displays, and networking devices. Images showcasing its array of ports are easily accessible.",
+  "product_image": "product_description_images/mac_mini_port.webp"
+ }
+},
+{
+ "model": "myapp.productdescription",
+ "pk": 14,
+ "fields": {
+  "product": 10,
+  "feature": "A17 Bionic Chip",
+  "product_description": "The iPhone 15 Pro is powered by the A17 Bionic chip, delivering unparalleled performance and efficiency for smooth multitasking, gaming, and app usage.",
+  "product_image": "product_description_images/A17-Bionic-1-e1691609087133.jpg"
+ }
+},
+{
+ "model": "myapp.productdescription",
+ "pk": 15,
+ "fields": {
+  "product": 21,
+  "feature": "Motion Sense",
+  "product_description": "The Pixel 4 XL comes equipped with Motion Sense, a feature powered by a radar chip that allows users to interact with their phone using gestures. This enables functions like skipping songs, silencing calls, and more without touching the device.",
+  "product_image": "product_description_images/motion_sense.webp"
+ }
+},
+{
+ "model": "myapp.productdescription",
+ "pk": 16,
+ "fields": {
+  "product": 21,
+  "feature": "Dual Camera System",
+  "product_description": "The device boasts a dual-camera system with a 12.2 MP main sensor and a 16 MP telephoto lens. This setup enhances photography capabilities, offering features such as Night Sight for low-light photography, Super Res Zoom for high-quality digital zoom, and improved portrait mode.",
+  "product_image": "product_description_images/dual_camera.jpg"
+ }
+},
+{
+ "model": "myapp.additionalinformation",
+ "pk": 1,
+ "fields": {
+  "product": 5,
+  "new_product_name": "Mac Mini",
+  "feature": "Performance",
+  "exisiting_product_description1": "Powered by the M1 chip, offering exceptional performance with up to 3.5x faster CPU and up to 6x faster GPU, ideal for demanding tasks and multitasking.",
+  "new_product_description": "Equipped with Intel processors, providing solid performance for everyday tasks but not as efficient or powerful as the M1 chip."
+ }
+},
+{
+ "model": "myapp.additionalinformation",
+ "pk": 2,
+ "fields": {
+  "product": 5,
+  "new_product_name": "Mac Mini",
+  "feature": "Display",
+  "exisiting_product_description1": "Includes a built-in 24-inch 4.5K Retina display with 4480 x 2520 resolution, delivering vibrant colors and sharp details right out of the box.",
+  "new_product_description": "Does not come with a display, requiring an external monitor to be connected, which can vary in quality and resolution based on the user's choice."
+ }
+},
+{
+ "model": "myapp.additionalinformation",
+ "pk": 3,
+ "fields": {
+  "product": 5,
+  "new_product_name": "Mac Mini",
+  "feature": "Design and Integration",
+  "exisiting_product_description1": "An all-in-one design that combines the computer, display, speakers, and camera into a single, sleek unit available in multiple vibrant colors.",
+  "new_product_description": "A compact and minimalist standalone desktop that requires additional peripherals such as a monitor, keyboard, and mouse to be fully functional, offering flexibility but more setup complexity."
+ }
+},
+{
+ "model": "myapp.additionalinformation",
+ "pk": 4,
+ "fields": {
+  "product": 6,
+  "new_product_name": "HP Pavilion x360",
+  "feature": "Performance",
+  "exisiting_product_description1": "Powered by Apple's M1 chip, offering exceptional speed and efficiency with up to 3.5x faster CPU performance and up to 5x faster GPU performance. Ideal for demanding tasks and multitasking.",
+  "new_product_description": "Equipped with Intel Core i5 processors, providing decent performance for everyday tasks but not matching the M1 chip's efficiency and speed for intensive applications."
+ }
+},
+{
+ "model": "myapp.additionalinformation",
+ "pk": 5,
+ "fields": {
+  "product": 6,
+  "new_product_name": "HP Pavilion x360",
+  "feature": "Battery Life:",
+  "exisiting_product_description1": "Boasts up to 18 hours of battery life, allowing all-day use on a single charge, perfect for on-the-go productivity and entertainment.",
+  "new_product_description": "Offers up to 8 hours of battery life, sufficient for a workday but requiring more frequent recharging compared to the MacBook Air"
+ }
+},
+{
+ "model": "myapp.additionalinformation",
+ "pk": 6,
+ "fields": {
+  "product": 6,
+  "new_product_name": "HP Pavilion x360:",
+  "feature": "Display Quality",
+  "exisiting_product_description1": "Features a 13.3-inch Retina display with vibrant colors and sharp details, providing an excellent visual experience for media consumption and creative work.",
+  "new_product_description": "Comes with a 14-inch Full HD touchscreen display, offering good visual quality but lacking the color accuracy and sharpness of the MacBook Air's Retina display."
+ }
+},
+{
+ "model": "myapp.additionalinformation",
+ "pk": 7,
+ "fields": {
+  "product": 7,
+  "new_product_name": "Google Pixel 4a",
+  "feature": "Camera Quality:",
+  "exisiting_product_description1": "Equipped with a single 12MP wide camera, capable of capturing high-quality photos and 4K videos. It offers features like Portrait mode with advanced bokeh and Depth Control for stunning portraits.",
+  "new_product_description": "Comes with a single 12.2MP rear camera with features like Night Sight for low-light photography and Super Res Zoom for detailed zoom shots. Google's computational photography enhances image quality, especially in challenging lighting conditions."
+ }
+},
+{
+ "model": "myapp.additionalinformation",
+ "pk": 8,
+ "fields": {
+  "product": 7,
+  "new_product_name": "Google Pixel 4a",
+  "feature": "Chipset and Performance",
+  "exisiting_product_description1": "Powered by the A13 Bionic chip, the same chip found in the iPhone 11 series, offering excellent performance for daily tasks, gaming, and multitasking.",
+  "new_product_description": "Features the Qualcomm Snapdragon 730G processor, providing smooth performance for most tasks but may lag behind the iPhone SE in demanding applications and gaming."
+ }
+},
+{
+ "model": "myapp.additionalinformation",
+ "pk": 9,
+ "fields": {
+  "product": 7,
+  "new_product_name": "Google Pixel 4a",
+  "feature": "Software and Updates",
+  "exisiting_product_description1": "Runs on iOS, offering a smooth and secure user experience with regular software updates directly from Apple, ensuring compatibility with the latest apps and features.",
+  "new_product_description": "Runs on stock Android with the promise of timely software updates directly from Google, providing a clean and intuitive user experience with access to the latest Android features and improvements."
+ }
+},
+{
+ "model": "myapp.additionalinformation",
+ "pk": 11,
+ "fields": {
+  "product": 8,
+  "new_product_name": "Samsung Galaxy Watch 4",
+  "feature": "Health and Fitness Tracking",
+  "exisiting_product_description1": "Offers comprehensive health and fitness tracking features, including heart rate monitoring, ECG app, blood oxygen monitoring, sleep tracking, and advanced workout metrics. It also provides personalized activity goals and coaching to help users stay motivated and active.",
+  "new_product_description": "Equipped with health monitoring features such as heart rate monitoring, ECG, blood pressure monitoring (where available), sleep tracking, and a wide range of workout tracking options. It also provides insights into stress levels and offers guided breathing exercises."
+ }
+},
+{
+ "model": "myapp.additionalinformation",
+ "pk": 12,
+ "fields": {
+  "product": 8,
+  "new_product_name": "Samsung Galaxy Watch 4",
+  "feature": "Operating System and Integration:",
+  "exisiting_product_description1": "Runs on watchOS, offering seamless integration with other Apple devices like iPhone, iPad, and Mac. It provides access to the extensive ecosystem of Apple apps, services, and features, including Siri integration, Apple Pay, and the ability to make and receive calls and messages.",
+  "new_product_description": "Runs on Wear OS powered by Samsung, providing compatibility with Android smartphones as well as some features with iOS devices. It offers integration with Google services and apps, including Google Assistant, Google Pay, and Google Play Store."
+ }
+},
+{
+ "model": "myapp.additionalinformation",
+ "pk": 13,
+ "fields": {
+  "product": 8,
+  "new_product_name": "Samsung Galaxy Watch 4",
+  "feature": "Design and Customization",
+  "exisiting_product_description1": "Features a sleek and modern design with customizable watch faces and interchangeable bands to suit personal style and preference. It offers a range of materials, including aluminum, stainless steel, and titanium, allowing users to choose the one that best fits their lifestyle.",
+  "new_product_description": "Comes in two sizes and various styles, including classic and sporty designs. It offers customizable watch faces and interchangeable bands, allowing users to personalize their watch to match their individual tastes and activities"
+ }
+},
+{
+ "model": "myapp.additionalinformation",
+ "pk": 14,
+ "fields": {
+  "product": 9,
+  "new_product_name": "Intel NUC",
+  "feature": "Performance",
+  "exisiting_product_description1": "Powered by the latest Apple silicon, it offers impressive performance with fast processing speeds and efficient multitasking capabilities, making it suitable for a wide range of tasks from everyday computing to creative work.",
+  "new_product_description": "Equipped with Intel processors, it provides decent performance for basic computing tasks but may lag behind the Mac Mini in terms of processing power and efficiency, especially for demanding applications."
+ }
+},
+{
+ "model": "myapp.additionalinformation",
+ "pk": 15,
+ "fields": {
+  "product": 9,
+  "new_product_name": "Intel NUC",
+  "feature": "Connectivity",
+  "exisiting_product_description1": "Offers a range of connectivity options including Thunderbolt ports, USB-C, HDMI, and Ethernet, providing versatility for connecting peripherals and accessories.",
+  "new_product_description": "Provides a variety of connectivity options similar to the Mac Mini, including USB ports, HDMI, and Ethernet, offering flexibility for connecting external devices and monitors."
+ }
+},
+{
+ "model": "myapp.additionalinformation",
+ "pk": 16,
+ "fields": {
+  "product": 9,
+  "new_product_name": "Intel NUC",
+  "feature": "Operating System",
+  "exisiting_product_description1": "Runs on macOS, Apple's proprietary operating system, providing a seamless and user-friendly experience with access to a wide range of apps and services from the Apple ecosystem.",
+  "new_product_description": "Supports various operating systems including Windows and Linux, allowing users to choose the OS that best suits their needs and preferences, providing flexibility in software compatibility and customization options."
+ }
+},
+{
+ "model": "myapp.additionalinformation",
+ "pk": 17,
+ "fields": {
+  "product": 10,
+  "new_product_name": "Xiaomi 14 Pro",
+  "feature": "Processor and Performance",
+  "exisiting_product_description1": "Chip: A17 Bionic chip Performance: Known for its exceptional speed and efficiency, the A17 Bionic chip offers top-tier performance for gaming, multitasking, and demanding applications, providing smooth and responsive user experiences.",
+  "new_product_description": "Chip: Snapdragon 8 Gen 2 Performance: The Snapdragon 8 Gen 2 is a powerful and efficient processor, delivering high performance and power efficiency, suitable for intensive gaming and multitasking. It provides a strong competitive edge in the Android ecosystem."
+ }
+},
+{
+ "model": "myapp.additionalinformation",
+ "pk": 18,
+ "fields": {
+  "product": 21,
+  "new_product_name": "iPhone 11 Pro",
+  "feature": "Display",
+  "exisiting_product_description1": "Type: P-OLED Size: 6.3 inches resolution: 1440 x 3040 pixels Refresh Rate: 90Hz, which provides smoother scrolling and animations.",
+  "new_product_description": "Type: Super Retina XDR OLED Size: 5.8 inches Resolution: 1125 x 2436 pixels Refresh Rate: 60Hz, which is standard for most smartphones."
+ }
+},
+{
+ "model": "myapp.additionalinformation",
+ "pk": 19,
+ "fields": {
+  "product": 21,
+  "new_product_name": "iPhone 11 Pro",
+  "feature": "Camera",
+  "exisiting_product_description1": "Rear Camera Setup: Dual cameras (12.2 MP main, 16 MP telephoto) Features: Night Sight for low-light photography, Super Res Zoom, improved portrait mode. Front Camera: 8 MP",
+  "new_product_description": "Rear Camera Setup: Triple cameras (12 MP main, 12 MP telephoto, 12 MP ultra-wide) Features: Night mode, Deep Fusion for detailed photos, Smart HDR for better dynamic range. Front Camera: 12 MP"
+ }
+},
+{
+ "model": "myapp.additionalinformation",
+ "pk": 20,
+ "fields": {
+  "product": 21,
+  "new_product_name": "iPhone 11 Pro",
+  "feature": "Performance",
+  "exisiting_product_description1": "Processor: Qualcomm Snapdragon 855 RAM 6 GB storage Options  64 GB or 128 GB (no expandable storage)",
+  "new_product_description": "Processor: Apple A13 Bionic RAM 4 GB Storage Options: 64 GB, 256 GB, or 512 GB (no expandable storage)"
+ }
+}
+]

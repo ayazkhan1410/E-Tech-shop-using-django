@@ -48,8 +48,12 @@ Follow these steps to set up the project locally:
 
 5. **Apply database migrations:**
 
+   Set `DJANGO_SECRET_KEY` first. Card payments and password emails also need the Stripe and email
+   settings listed in `.env.example`. Set them as environment variables: the app does not read `.env` by itself.
+
    ```bash
    python manage.py migrate
+   python manage.py loaddata catalog  # sample products
    ```
 
 6. **Create a superuser (for accessing the admin panel):**
